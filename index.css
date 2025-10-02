@@ -9,10 +9,12 @@
 
 #hour, #minutes, #seconds{
     position: absolute;
-    background: black;
     border-radius: 10px;
     transform-origin: bottom;
+    transition: transform 0.05s linear;
+    background: black;
 }
+
 #hour {
     height: 27%;
     width: 2%;
@@ -22,9 +24,9 @@
 }
 
 #minutes {
-    height: 30%;
+    height: 34%;
     width: 2%;
-    top: 22%;
+    top: 17%;
     left: 48.8%;
     opacity: 0.8;
 }
@@ -36,3 +38,16 @@
     left: 49.4%;
     opacity: 0.8;
 }
+
+#center {
+    position: absolute;
+    width: 3%;
+    height: 3%;
+    border-radius: 50%;
+    background: #000;  
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    pointer-events: none;
+  }
